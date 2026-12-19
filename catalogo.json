@@ -7,5 +7,15 @@
     }
   ],
   "videos": [],
-  "sponsors": []
+  "sponsors": [],
+  "ads": [
+    {
+      "id": "sc-sistema-construtivo-01",
+      "type": "video",
+      "url": "https://pub-31b29fed231c47018e13819c0b9d2877.r2.dev/anuncios/sc-sistema-construtivo.mp4",
+      "durationSec": 0,
+      "link": "",
+      "name": "SC — Sistema Construtivo"
+    }
+  ]
 }
